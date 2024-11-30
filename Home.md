@@ -1,1 +1,7 @@
-Welcome to the ViessmannOneBaseLocal wiki!
+# Installation
+
+# Usage
+
+# Limitations
+
+# Dependencies
