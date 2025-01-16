@@ -1,5 +1,11 @@
 # Installation
 
+##Linux
+
+##Windows
+
+##MacOS
+
 # Usage
 
 # Limitations
