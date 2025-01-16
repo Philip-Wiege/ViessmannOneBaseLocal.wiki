@@ -1,10 +1,10 @@
 # Installation
 
-##Linux
+## Linux
 
-##Windows
+## Windows
 
-##MacOS
+## MacOS
 
 # Usage
 
